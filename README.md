@@ -1,8 +1,4 @@
-<!-- ============================================================================
-     README DEL REPO → Stritu/Estudio-de-mortalidad-y-derivados/README.md
-     Mejora del original: badge corregido, capturas y tabla de tecnologías.
-     Las capturas son marcadores: crea docs/ y súbelas para que se vean.
-     ============================================================================ -->
+<!-- README del repo Stritu/Estudio-de-mortalidad-y-derivados -->
 
 # Análisis de defunciones — España y Europa
 
@@ -12,9 +8,9 @@
 
 > 🚀 **[Probar la app en vivo](https://stritu.shinyapps.io/mortalidad-provincias/)** · 📄 [Materiales y publicaciones en OSF](https://osf.io/vnbxk/overview)
 
-<!-- Captura principal: sustituye por tu PNG real
-![Vista general de la app](docs/preview.png)
--->
+[![Vista general de la app](docs/preview.png)](https://stritu.shinyapps.io/mortalidad-provincias/)
+
+*Mapa provincial de causas de defunción, 2022.*
 
 ## Qué incluye
 
@@ -26,12 +22,6 @@
 - **Regresiones**: entre causas con supuestos, Moran y matriz de validez.
 - **Exceso de mortalidad**: P-score vs. media 2015–2019, anual y mensual.
 - **Multivariante**: PCA + k-means con codo, silueta y perfiles.
-
-<!-- Capturas adicionales (opcional):
-| Causas de defunción | Comparación Europa |
-| --- | --- |
-| ![Mapa de causas](docs/causas.png) | ![Mapa de Europa](docs/europa.png) |
--->
 
 ## Tecnologías
 
